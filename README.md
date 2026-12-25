@@ -6,22 +6,22 @@
 
 <table>
 <tr>
-<td width="50%" align="center"><strong><a href="https://github.com/Amano-Tooko/cae-lanes">cae-lanes</a> · 工程仿真</strong><br><sub>Finite element analysis</sub></td>
 <td width="50%" align="center"><strong><a href="https://github.com/Amano-Tooko/dsh-quest">dsh-quest</a> · 任务执行与验收</strong><br><sub>Agent workflows</sub></td>
+<td width="50%" align="center"><strong><a href="https://github.com/Amano-Tooko/cae-lanes">cae-lanes</a> · 工程仿真</strong><br><sub>Finite element analysis</sub></td>
 </tr>
 <tr>
+<td width="50%" align="center"><a href="https://amano-tooko.github.io/dsh-quest/?case=build"><img width="100%" src="https://raw.githubusercontent.com/Amano-Tooko/dsh-quest/main/assets/workbench.gif" alt="Quest 工作台演示验收失败、修复与重跑"></a></td>
 <td width="50%" align="center"><a href="https://amano-tooko.github.io/cae-lanes/?case=plate&amp;lang=zh"><img width="100%" src="https://raw.githubusercontent.com/Amano-Tooko/cae-lanes/main/docs/viewer/media/readme.gif" alt="CalculiX 仿真结果与网格细化演示"></a></td>
-<td width="50%" align="center"><a href="https://amano-tooko.github.io/dsh-quest/"><img width="100%" src="https://raw.githubusercontent.com/Amano-Tooko/dsh-quest/main/assets/workbench.gif" alt="Quest 工作台演示验收失败、修复与重跑"></a></td>
 </tr>
 <tr>
+<td width="50%" valign="top">让 AI 在后台跑构建、测试和批处理。集成测试失败时，Quest 会暂停打包，直到修复后重新验收通过。</td>
 <td width="50%" valign="top">从参数化建模、网格划分到 CalculiX 求解。拖动滑块，观察网格加密后孔边应力如何变化。</td>
-<td width="50%" valign="top">在本地后台运行构建、测试和批处理任务。验收失败时暂停后续步骤，修复并通过复核后再继续。</td>
 </tr>
 <tr>
+<td align="center"><strong><a href="https://amano-tooko.github.io/dsh-quest/?case=build">体验应用发布流水线 ↗</a></strong> · <a href="https://github.com/Amano-Tooko/dsh-quest">GitHub</a><br>
+<img alt="npm" src="https://img.shields.io/npm/v/dsh-quest-service?color=007d73"> <img alt="GitHub stars" src="https://img.shields.io/github/stars/Amano-Tooko/dsh-quest"> <img alt="npm monthly downloads" src="https://img.shields.io/npm/dm/dsh-quest-service"></td>
 <td align="center"><strong><a href="https://amano-tooko.github.io/cae-lanes/?case=plate&amp;lang=zh">查看 3D 算例 ↗</a></strong> · <a href="https://github.com/Amano-Tooko/cae-lanes">GitHub</a><br>
 <img alt="PyPI" src="https://img.shields.io/pypi/v/cae-lanes?color=007d73"> <img alt="GitHub stars" src="https://img.shields.io/github/stars/Amano-Tooko/cae-lanes"> <img alt="PyPI monthly downloads" src="https://img.shields.io/pypi/dm/cae-lanes"></td>
-<td align="center"><strong><a href="https://amano-tooko.github.io/dsh-quest/">体验验收流程 ↗</a></strong> · <a href="https://github.com/Amano-Tooko/dsh-quest">GitHub</a><br>
-<img alt="npm" src="https://img.shields.io/npm/v/dsh-quest-service?color=007d73"> <img alt="GitHub stars" src="https://img.shields.io/github/stars/Amano-Tooko/dsh-quest"> <img alt="npm monthly downloads" src="https://img.shields.io/npm/dm/dsh-quest-service"></td>
 </tr>
 </table>
 
