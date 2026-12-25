@@ -1,36 +1,44 @@
-# Hi, I'm Amano-Tooko 👋
+<h1 align="center">Hi, I'm Amano-Tooko 👋</h1>
+<p align="center">
+  我做开源工具，让 AI Agent 在后台执行任务，也能按你的标准检查结果。<br>
+  <sub>I build open-source tools for AI agents to run tasks and verify results.</sub>
+</p>
 
-给 AI agent 做「干活」的工具：多 Agent 协作流水线、CAE 自动化、科研工具链。
+<table>
+<tr>
+<td width="50%" align="center"><strong><a href="https://github.com/Amano-Tooko/cae-lanes">cae-lanes</a> · 工程仿真</strong><br><sub>Finite element analysis</sub></td>
+<td width="50%" align="center"><strong><a href="https://github.com/Amano-Tooko/dsh-quest">dsh-quest</a> · 任务执行与验收</strong><br><sub>Agent workflows</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://amano-tooko.github.io/cae-lanes/?case=plate&amp;lang=zh"><img width="100%" src="https://raw.githubusercontent.com/Amano-Tooko/cae-lanes/main/docs/viewer/media/readme.gif" alt="CalculiX 仿真结果与网格细化演示"></a></td>
+<td width="50%" align="center"><a href="https://amano-tooko.github.io/dsh-quest/"><img width="100%" src="https://raw.githubusercontent.com/Amano-Tooko/dsh-quest/main/assets/workbench.gif" alt="Quest 工作台演示验收失败、修复与重跑"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top">从参数化建模、网格划分到 CalculiX 求解。拖动滑块，观察网格加密后孔边应力如何变化。</td>
+<td width="50%" valign="top">在本地后台运行构建、测试和批处理任务。验收失败时暂停后续步骤，修复并通过复核后再继续。</td>
+</tr>
+<tr>
+<td align="center"><strong><a href="https://amano-tooko.github.io/cae-lanes/?case=plate&amp;lang=zh">查看 3D 算例 ↗</a></strong> · <a href="https://github.com/Amano-Tooko/cae-lanes">GitHub</a><br>
+<img alt="PyPI" src="https://img.shields.io/pypi/v/cae-lanes?color=007d73"> <img alt="GitHub stars" src="https://img.shields.io/github/stars/Amano-Tooko/cae-lanes"> <img alt="PyPI monthly downloads" src="https://img.shields.io/pypi/dm/cae-lanes"></td>
+<td align="center"><strong><a href="https://amano-tooko.github.io/dsh-quest/">体验验收流程 ↗</a></strong> · <a href="https://github.com/Amano-Tooko/dsh-quest">GitHub</a><br>
+<img alt="npm" src="https://img.shields.io/npm/v/dsh-quest-service?color=007d73"> <img alt="GitHub stars" src="https://img.shields.io/github/stars/Amano-Tooko/dsh-quest"> <img alt="npm monthly downloads" src="https://img.shields.io/npm/dm/dsh-quest-service"></td>
+</tr>
+</table>
 
-**English in one line:** tools that let AI agents actually get work done — a multi-agent orchestration pipeline, CAE automation, and research tooling.
+两个项目都能独立使用。也可以让 Quest [调度一组开孔板仿真](https://github.com/Amano-Tooko/cae-lanes/tree/main/examples/quest_plate)，由 cae-lanes 复核求解结果，验收通过后再生成报告。
 
-## 🧭 工具生态
+## 科研工具 · Research
 
-核心是 **dsh-quest**：多 Agent 协作流水线（派单 → 后台执行 → 机器判定 → 署名回执 → 自动修复），经 QQ 桥把进度与结果通知给用户；其余工具是它能调度或配套的能力模块。
+| 项目 | 用途 |
+| --- | --- |
+| [paper-fetch-mcp](https://github.com/Amano-Tooko/paper-fetch-mcp) | 检索论文，优先查找开放版本并提取全文 |
+| [mcp-libre](https://github.com/Amano-Tooko/mcp-libre) | 在 Word 与 PDF 之间转换文档，保留数学公式 |
+| [nastran-gif-tool](https://github.com/Amano-Tooko/nastran-gif-tool) | 将 Nastran 求解结果转成变形动画 |
 
-## 🚀 项目
+## 开发工具 · Development
 
-### 核心：多 Agent 协作流水线
-
-- **[dsh-quest](https://github.com/Amano-Tooko/dsh-quest)** — 多 Agent 协作流水线，所有工具的核心：任务线编排、后台执行、机器判定验收、署名回执、自动修复、控制台画板；通过 QQ 桥通知用户。
-
-### CAE 与科研自动化
-
-- **[cae-lanes](https://github.com/Amano-Tooko/cae-lanes)** — CAE 自动化全流程：参数化建模、网格划分、COMSOL / Abaqus / Creo 仿真与结果处理。
-- **[paper-fetch-mcp](https://github.com/Amano-Tooko/paper-fetch-mcp)** — 文献调研 + 全文下载：Unpaywall OA 优先、机构订阅直连、全文文本提取。
-- **[mcp-libre](https://github.com/Amano-Tooko/mcp-libre)** — docx↔pdf 公式感知转换（OMML → Word COM，LibreOffice 回退）。
-
-### DeepSeek Harness（DSH）插件
-
-- **[dsh-task-summary](https://github.com/Amano-Tooko/dsh-task-summary)** — 右侧栏任务总览：AI 读写任务、进度记录、历史追踪。
-- **[dsh-py-resource-monitor](https://github.com/Amano-Tooko/dsh-py-resource-monitor)** — Python 进程 CPU / GPU / 内存 / 运行时长监控。
-
-### 小工具
-
-- **[gemini-ip-checker](https://github.com/Amano-Tooko/gemini-ip-checker)** — 查代理节点出口 IP 能不能干净访问 Google Gemini。
-- **[nastran-gif-tool](https://github.com/Amano-Tooko/nastran-gif-tool)** — Nastran 变形结果一键转 GIF。
-- **[qq-bridge-work](https://github.com/Amano-Tooko/qq-bridge-work)** — QQ ⟷ DSH 桥：任务通知、远程指令。
-
-## 联系
-
-有问题欢迎开 issue。
+| 项目 | 用途 |
+| --- | --- |
+| [dsh-task-summary](https://github.com/Amano-Tooko/dsh-task-summary) | 在 DSH 侧栏查看任务进度和历史记录 |
+| [dsh-py-resource-monitor](https://github.com/Amano-Tooko/dsh-py-resource-monitor) | 监控 Python 进程的 CPU、GPU、内存占用和运行时长 |
+| [qq-bridge-work](https://github.com/Amano-Tooko/qq-bridge-work) | 通过 QQ 接收任务通知、发送远程指令 |
