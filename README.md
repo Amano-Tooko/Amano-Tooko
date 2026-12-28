@@ -6,7 +6,7 @@
 
 <table>
 <tr>
-<td width="50%" align="center"><strong><a href="https://github.com/Amano-Tooko/dsh-quest">dsh-quest</a> · 多 Agent 协作与验收</strong><br><sub>Multi-agent workflows and verification</sub></td>
+<td width="50%" align="center"><strong><a href="https://github.com/Amano-Tooko/dsh-quest">Quest</a> · 多 Agent 协作与验收</strong><br><sub>Multi-agent workflows and verification</sub></td>
 <td width="50%" align="center"><strong><a href="https://github.com/Amano-Tooko/cae-lanes">cae-lanes</a> · AI 工程仿真</strong><br><sub>Engineering simulation for AI agents</sub></td>
 </tr>
 <tr>
@@ -14,11 +14,11 @@
 <td width="50%" align="center"><a href="https://amano-tooko.github.io/cae-lanes/?case=plate&amp;lang=zh"><img width="100%" src="https://raw.githubusercontent.com/Amano-Tooko/cae-lanes/main/docs/viewer/media/readme.gif" alt="CalculiX 仿真结果与网格细化演示"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">主 Agent 拆解任务，多个子 Agent 分组并行执行。Quest 负责任务调度、交付物验收与结果回传。<br><br>
-<strong>调度</strong> · 按有向无环图（DAG）管理任务依赖，独立分支并行运行。<br>
-<strong>验收</strong> · 核对退出码、产物文件与数值阈值。<br>
-<strong>异常处理</strong> · 验收失败时暂停依赖该结果的任务，修复后重新验收。<br>
-<strong>追踪</strong> · 各组独立记录任务历史，验收回执定向返回主对话。</td>
+<td width="50%" valign="top">主 Agent 拆解任务，多个子 Agent 分组并行执行。Quest 按依赖关系调度任务，把验收回执送回主对话。<br><br>
+<strong>协作</strong> · 各组独立记录任务历史，开发和只读审核可分配不同权限。<br>
+<strong>恢复</strong> · 验收失败时暂停下游任务。可重跑的节点按设定次数修复，重新验收后再继续。<br><br>
+<strong><a href="https://github.com/Amano-Tooko/dsh-quest/tree/main/plugins/quest-verifier#quest-verifier">Quest Verifier</a> · 独立验收</strong><br>
+在 DSH 中离线核对本轮产物、测试结果和数值阈值，无需启动 Quest 服务。</td>
 <td width="50%" valign="top">通过工程 Skills 和 MCP 工具，让 AI Agent 自动执行参数化建模、网格划分、仿真求解与结果复核。<br><br>
 <strong>建模</strong> · 使用 build123d 生成参数化几何模型。<br>
 <strong>网格</strong> · 使用 Gmsh 划分网格并局部加密，已集成大连理工大学的 <a href="https://atomgit.com/yanhekaiyuan/parallel_tetmesh">PanaParaMesher</a>，用于并行细化四面体网格。<br>
@@ -26,7 +26,7 @@
 <strong>复核</strong> · 检查反力平衡、网格收敛性及与理论解的偏差。</td>
 </tr>
 <tr>
-<td align="center"><strong><a href="https://amano-tooko.github.io/dsh-quest/?case=build">任务验收与重试示例 ↗</a></strong> · <a href="https://github.com/Amano-Tooko/dsh-quest">GitHub</a><br>
+<td align="center"><strong><a href="https://amano-tooko.github.io/dsh-quest/?case=build">验收演示 ↗</a></strong> · <a href="https://github.com/Amano-Tooko/dsh-quest/blob/main/README.zh.md#quest-map">模块导航</a> · <a href="https://github.com/Amano-Tooko/dsh-quest">GitHub</a><br>
 <img alt="npm" src="https://img.shields.io/npm/v/dsh-quest-service?color=007d73"> <img alt="GitHub stars" src="https://img.shields.io/github/stars/Amano-Tooko/dsh-quest"> <img alt="npm monthly downloads" src="https://img.shields.io/npm/dm/dsh-quest-service"></td>
 <td align="center"><strong><a href="https://amano-tooko.github.io/cae-lanes/?case=plate&amp;lang=zh">开孔板网格收敛算例 ↗</a></strong> · <a href="https://github.com/Amano-Tooko/cae-lanes">GitHub</a><br>
 <img alt="PyPI" src="https://img.shields.io/pypi/v/cae-lanes?color=007d73"> <img alt="GitHub stars" src="https://img.shields.io/github/stars/Amano-Tooko/cae-lanes"> <img alt="PyPI monthly downloads" src="https://img.shields.io/pypi/dm/cae-lanes"></td>
