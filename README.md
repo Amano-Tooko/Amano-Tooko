@@ -18,7 +18,7 @@
 <strong>协作</strong> · 各组独立记录任务历史，开发和只读审核可分配不同权限。<br>
 <strong>恢复</strong> · 验收失败时暂停下游任务。可重跑的节点按设定次数修复，重新验收后再继续。<br><br>
 <strong><a href="https://github.com/Amano-Tooko/dsh-quest/tree/main/plugins/quest-verifier#quest-verifier">Quest Verifier</a> · 独立验收</strong><br>
-在 DSH 中离线核对本轮产物、测试结果和数值阈值，无需启动 Quest 服务。</td>
+面向各类 AI Agent，按预设规则离线核验任务产物、测试结果和数值指标，无需启动 Quest 服务。</td>
 <td width="50%" valign="top">通过工程 Skills 和 MCP 工具，让 AI Agent 自动执行参数化建模、网格划分、仿真求解与结果复核。<br><br>
 <strong>建模</strong> · 使用 build123d 生成参数化几何模型。<br>
 <strong>网格</strong> · 使用 Gmsh 划分网格并局部加密，已集成大连理工大学的 <a href="https://atomgit.com/yanhekaiyuan/parallel_tetmesh">PanaParaMesher</a>，用于并行细化四面体网格。<br>
