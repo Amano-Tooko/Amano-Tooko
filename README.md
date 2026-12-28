@@ -7,7 +7,7 @@
 <table>
 <tr>
 <td width="50%" align="center"><strong><a href="https://github.com/Amano-Tooko/dsh-quest">Quest</a> · 多 Agent 协作与验收</strong><br><sub>Multi-agent workflows and verification</sub></td>
-<td width="50%" align="center"><strong><a href="https://github.com/Amano-Tooko/cae-lanes">cae-lanes</a> · AI 工程仿真</strong><br><sub>Engineering simulation for AI agents</sub></td>
+<td width="50%" align="center"><strong><a href="https://github.com/Amano-Tooko/cae-lanes">cae-lanes</a> · AI 工程仿真与移动端</strong><br><sub>Engineering simulation for AI agents and Android</sub></td>
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://amano-tooko.github.io/dsh-quest/?case=build"><img width="100%" src="https://raw.githubusercontent.com/Amano-Tooko/dsh-quest/main/assets/workbench.gif" alt="Quest 工作台演示验收失败、修复与重跑"></a></td>
@@ -19,16 +19,17 @@
 <strong>恢复</strong> · 验收失败时暂停下游任务。可重跑的节点按设定次数修复，重新验收后再继续。<br><br>
 <strong><a href="https://github.com/Amano-Tooko/dsh-quest/tree/main/plugins/quest-verifier#quest-verifier">Quest Verifier</a> · 独立验收</strong><br>
 面向各类 AI Agent，按预设规则离线核验任务产物、测试结果和数值指标，无需启动 Quest 服务。</td>
-<td width="50%" valign="top">通过工程 Skills 和 MCP 工具，让 AI Agent 自动执行参数化建模、网格划分、仿真求解与结果复核。<br><br>
-<strong>建模</strong> · 使用 build123d 生成参数化几何模型。<br>
+<td width="50%" valign="top"><strong>CAE 工程台 · Android Beta</strong><br>在手机上绘制二维轮廓、设置边界条件并离线求解。小型三维算例可在本机计算，多面耦合与几何非线性由工作站求解，结果回传手机查看。<br><br><strong>AI 仿真工作流</strong> · 通过工程 Skills 和 MCP 工具，让 AI Agent 用 build123d 参数化建模、划分网格、求解并复核结果。<br>
+
 <strong>网格</strong> · 使用 Gmsh 划分网格并局部加密，已集成大连理工大学的 <a href="https://atomgit.com/yanhekaiyuan/parallel_tetmesh">PanaParaMesher</a>，用于并行细化四面体网格。<br>
 <strong>求解</strong> · 支持开源求解器 CalculiX，也可对接本地授权的 Abaqus、MSC Nastran 和 COMSOL。<br>
+<strong>Nastran</strong> · 电脑端可生成静力 BDF，并将工况转为瞬态或模态分析。<br>
 <strong>复核</strong> · 检查反力平衡、网格收敛性及与理论解的偏差。</td>
 </tr>
 <tr>
 <td align="center"><strong><a href="https://amano-tooko.github.io/dsh-quest/?case=build">验收演示 ↗</a></strong> · <a href="https://github.com/Amano-Tooko/dsh-quest/blob/main/README.zh.md#quest-map">模块导航</a> · <a href="https://github.com/Amano-Tooko/dsh-quest">GitHub</a><br>
 <img alt="npm" src="https://img.shields.io/npm/v/dsh-quest-service?color=007d73"> <img alt="GitHub stars" src="https://img.shields.io/github/stars/Amano-Tooko/dsh-quest"> <img alt="npm monthly downloads" src="https://img.shields.io/npm/dm/dsh-quest-service"></td>
-<td align="center"><strong><a href="https://amano-tooko.github.io/cae-lanes/?case=plate&amp;lang=zh">开孔板网格收敛算例 ↗</a></strong> · <a href="https://github.com/Amano-Tooko/cae-lanes">GitHub</a><br>
+<td align="center"><strong><a href="https://amano-tooko.github.io/cae-lanes/pocket/">手机网页体验 ↗</a></strong> · <a href="https://github.com/Amano-Tooko/cae-lanes/releases/tag/v0.8.0">下载 Android Beta</a> · <a href="https://amano-tooko.github.io/cae-lanes/?case=plate&amp;lang=zh">开孔板算例</a> · <a href="https://github.com/Amano-Tooko/cae-lanes">GitHub</a><br>
 <img alt="PyPI" src="https://img.shields.io/pypi/v/cae-lanes?color=007d73"> <img alt="GitHub stars" src="https://img.shields.io/github/stars/Amano-Tooko/cae-lanes"> <img alt="PyPI monthly downloads" src="https://img.shields.io/pypi/dm/cae-lanes"></td>
 </tr>
 </table>
