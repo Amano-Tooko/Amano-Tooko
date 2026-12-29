@@ -21,7 +21,7 @@
 面向各类 AI Agent，按预设规则离线核验任务产物、测试结果和数值指标，无需启动 Quest 服务。<br><br>
 <strong><a href="https://go.chimneys.ai/p/dsh-go-quest">从 DSH Go 商城安装 Quest ↗</a></strong><br>
 在手机上只读查看任务进度、验收结果和节点冻结原因。远程主机需运行 Quest 服务，已装完整版时请使用<a href="https://github.com/Amano-Tooko/dsh-quest/tree/main/plugins/dsh-go-quest">独立的 DSH Web 配置</a>。</td>
-<td width="50%" valign="top"><strong>CAE 工程台 · Android Beta</strong><br><a href="https://amano-tooko.github.io/cae-lanes/pocket/">免安装试算三维直杆和二维开孔板</a>。小模型可离线求解。Android 版可配对自有工作站，提交多面耦合与几何非线性工况，取回结果后点查应力。<br><br><strong>AI 仿真工作流</strong> · 通过工程 Skills 和 MCP 工具，让 AI Agent 用 build123d 参数化建模、划分网格、求解并复核结果。<br>
+<td width="50%" valign="top"><strong>CAE Pocket · 网页版与 Android Beta</strong><br><a href="https://caepocket.cn/?utm_source=github">免安装试算三维直杆和二维开孔板</a>。小模型可在本机离线求解。Android 版可配对自有工作站，提交多面耦合与几何非线性工况，取回结果后点查应力。<br><br><strong>AI 仿真工作流</strong> · 通过工程 Skills 和 MCP 工具，让 AI Agent 用 build123d 参数化建模、划分网格、求解并复核结果。<br>
 
 <strong>网格</strong> · 使用 Gmsh 划分网格并局部加密，已集成大连理工大学的 <a href="https://atomgit.com/yanhekaiyuan/parallel_tetmesh">PanaParaMesher</a>，用于并行细化四面体网格。<br>
 <strong>求解</strong> · 支持开源求解器 CalculiX，电脑端另有 Abaqus、MSC Nastran 和 COMSOL 的部分接口，实际求解需相应授权。<br>
@@ -31,7 +31,7 @@
 <tr>
 <td align="center"><strong><a href="https://amano-tooko.github.io/dsh-quest/?case=build">验收演示 ↗</a></strong> · <a href="https://github.com/Amano-Tooko/dsh-quest/blob/main/README.zh.md#quest-map">模块导航</a> · <a href="https://github.com/Amano-Tooko/dsh-quest">GitHub</a><br>
 <img alt="npm" src="https://img.shields.io/npm/v/dsh-quest-service?color=007d73"> <img alt="GitHub stars" src="https://img.shields.io/github/stars/Amano-Tooko/dsh-quest"> <img alt="npm monthly downloads" src="https://img.shields.io/npm/dm/dsh-quest-service"></td>
-<td align="center"><strong><a href="https://amano-tooko.github.io/cae-lanes/pocket/">手机网页体验 ↗</a></strong> · <a href="https://github.com/Amano-Tooko/cae-lanes/releases/tag/v0.8.0">下载 Android Beta</a> · <a href="https://amano-tooko.github.io/cae-lanes/?case=plate&amp;lang=zh">开孔板回放</a> · <a href="https://github.com/Amano-Tooko/cae-lanes">GitHub</a><br>
+<td align="center"><strong><a href="https://caepocket.cn/?utm_source=github">CAE Pocket 官网 ↗</a></strong> · <a href="https://amano-tooko.github.io/cae-lanes/pocket/">备用入口与旧工程</a> · <a href="https://github.com/Amano-Tooko/cae-lanes/releases/tag/v0.8.1">Android 0.8.1 Beta</a> · <a href="https://amano-tooko.github.io/cae-lanes/?case=plate&amp;lang=zh">开孔板回放</a> · <a href="https://github.com/Amano-Tooko/cae-lanes">GitHub</a><br>
 <img alt="PyPI" src="https://img.shields.io/pypi/v/cae-lanes?color=007d73"> <img alt="GitHub stars" src="https://img.shields.io/github/stars/Amano-Tooko/cae-lanes"> <img alt="PyPI monthly downloads" src="https://img.shields.io/pypi/dm/cae-lanes"></td>
 </tr>
 </table>
