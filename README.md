@@ -18,7 +18,9 @@
 <strong>协作</strong> · 各组独立记录任务历史，开发和只读审核可分配不同权限。<br>
 <strong>恢复</strong> · 验收失败时暂停下游任务。可重跑的节点按设定次数修复，重新验收后再继续。<br><br>
 <strong><a href="https://github.com/Amano-Tooko/dsh-quest/tree/main/plugins/quest-verifier#quest-verifier">Quest Verifier</a> · 独立验收</strong><br>
-面向各类 AI Agent，按预设规则离线核验任务产物、测试结果和数值指标，无需启动 Quest 服务。</td>
+面向各类 AI Agent，按预设规则离线核验任务产物、测试结果和数值指标，无需启动 Quest 服务。<br><br>
+<strong><a href="https://go.chimneys.ai/p/dsh-go-quest">从 DSH Go 商城安装 Quest ↗</a></strong><br>
+在手机上只读查看任务进度、验收结果和节点冻结原因。远程主机需运行 Quest 服务，已装完整版时请使用<a href="https://github.com/Amano-Tooko/dsh-quest/tree/main/plugins/dsh-go-quest">独立的 DSH Web 配置</a>。</td>
 <td width="50%" valign="top"><strong>CAE 工程台 · Android Beta</strong><br><a href="https://amano-tooko.github.io/cae-lanes/pocket/">免安装试算三维直杆和二维开孔板</a>。小模型可离线求解。Android 版可配对自有工作站，提交多面耦合与几何非线性工况，取回结果后点查应力。<br><br><strong>AI 仿真工作流</strong> · 通过工程 Skills 和 MCP 工具，让 AI Agent 用 build123d 参数化建模、划分网格、求解并复核结果。<br>
 
 <strong>网格</strong> · 使用 Gmsh 划分网格并局部加密，已集成大连理工大学的 <a href="https://atomgit.com/yanhekaiyuan/parallel_tetmesh">PanaParaMesher</a>，用于并行细化四面体网格。<br>
